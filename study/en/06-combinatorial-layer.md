@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](06-combinatorial-layer.md) | [Japanese](../06-combinatorial-layer.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-well-founded.md) [3](03-sigma1-elementary.md) [4](04-patterns-of-resemblance.md) [5](05-omegay-mountain.md) 6 [7](07-relation-r.md) [8](08-closure-chain.md) [9](09-obligations.md) ) ( [English](06-combinatorial-layer.md) | [Japanese](../06-combinatorial-layer.md) )
 
-# Phyrion's combinatorial layer for ω-Y
+# Chapter 6: Phyrion's combinatorial layer for ω-Y
 
 Prerequisites
 

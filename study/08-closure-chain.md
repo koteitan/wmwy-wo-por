@@ -1,6 +1,6 @@
-[← Back](README.md) | [English](en/08-closure-chain.md) | [Japanese](08-closure-chain.md)
+[← parent](README.md) ( [1](01-ordinals.md) [2](02-well-founded.md) [3](03-sigma1-elementary.md) [4](04-patterns-of-resemblance.md) [5](05-omegay-mountain.md) [6](06-combinatorial-layer.md) [7](07-relation-r.md) 8 [9](09-obligations.md) ) ( [English](en/08-closure-chain.md) | [Japanese](08-closure-chain.md) )
 
-# ω₁ より下の閉包と鎖
+# ８章: ω₁ より下の閉包と鎖
 
 前提
 
